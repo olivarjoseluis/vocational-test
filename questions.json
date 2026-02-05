@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Te gusta desarmar cosas solo para ver cómo funcionan por dentro?",
+    "area": "Tecnología/Mecánica"
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Eres el que siempre ayuda a sus amigos a configurar el celular o la PC?",
+    "area": "Tecnología"
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Prefieres seguir instrucciones de un manual antes de intentar armar algo a ciegas?",
+    "area": "Organización"
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Te sientes cómodo hablando en público si es para defender una idea en la que crees?",
+    "area": "Persuasión"
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Te gusta más pasar tiempo al aire libre que estar en una oficina?",
+    "area": "Naturaleza"
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Te detienes a mirar los detalles de un logo o el diseño de una publicidad en la calle?",
+    "area": "Creatividad"
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Te gusta investigar por qué ocurren las enfermedades o cómo funciona el cuerpo?",
+    "area": "Ciencia"
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Eres de los que prefiere trabajar solo para concentrarse mejor?",
+    "area": "Analítico"
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Te gusta organizar las salidas o viajes con tus amigos (horarios, transporte, etc.)?",
+    "area": "Gestión"
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Sientes curiosidad por saber cómo se crean las aplicaciones que usas a diario?",
+    "area": "Tecnología"
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Te gusta leer o ver documentales sobre crímenes reales o misterios sin resolver?",
+    "area": "Investigación"
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Disfrutas dibujando, pintando o haciendo algo manual en tu tiempo libre?",
+    "area": "Creatividad"
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Te gusta ayudar a otras personas con sus problemas personales?",
+    "area": "Social"
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Te interesan las noticias sobre la economía o cómo ganar dinero con negocios propios?",
+    "area": "Emprendimiento"
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Prefieres que alguien te diga exactamente qué hacer en lugar de tener que decidir tú?",
+    "area": "Convencional"
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Te gusta cuidar plantas o pasar tiempo con animales?",
+    "area": "Naturaleza"
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Te divierte resolver acertijos lógicos o problemas de matemáticas?",
+    "area": "Lógica"
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Te imaginas diseñando la ropa que la gente usará en el futuro?",
+    "area": "Creatividad"
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Te gusta escribir historias, poemas o blogs?",
+    "area": "Comunicación"
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Te interesa saber cómo se filman y editan las películas?",
+    "area": "Audiovisual"
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Prefieres arreglar algo que se rompió en casa antes que llamar a un técnico?",
+    "area": "Técnico"
+  },
+  {
+    "id": 22,
+    "pregunta": "¿Te gustaría trabajar en un laboratorio haciendo experimentos?",
+    "area": "Ciencia"
+  },
+  {
+    "id": 23,
+    "pregunta": "¿Te gusta llevar un registro detallado de tus gastos o ahorros?",
+    "area": "Finanzas"
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Disfrutas convenciendo a los demás de que tu serie favorita es la mejor?",
+    "area": "Persuasión"
+  },
+  {
+    "id": 25,
+    "pregunta": "¿Te gusta cocinar y experimentar con nuevas recetas?",
+    "area": "Creatividad/Técnico"
+  },
+  {
+    "id": 26,
+    "pregunta": "¿Te gustaría enseñar a niños o jóvenes sobre algún tema que te apasione?",
+    "area": "Social"
+  },
+  {
+    "id": 27,
+    "pregunta": "¿Te interesa la política o cómo se organiza la sociedad?",
+    "area": "Humanidades"
+  },
+  {
+    "id": 28,
+    "pregunta": "¿Eres bueno ordenando archivos o carpetas en la computadora?",
+    "area": "Organización"
+  },
+  {
+    "id": 29,
+    "pregunta": "¿Te gusta hacer ejercicio o practicar deportes de contacto?",
+    "area": "Físico"
+  },
+  {
+    "id": 30,
+    "pregunta": "¿Te preguntas a menudo cómo funcionan los astros o el universo?",
+    "area": "Investigación"
+  },
+  {
+    "id": 31,
+    "pregunta": "¿Te gustaría diseñar un edificio o la decoración de una habitación?",
+    "area": "Diseño"
+  },
+  {
+    "id": 32,
+    "pregunta": "¿Te sientes bien cuidando a personas mayores o enfermas?",
+    "area": "Salud/Social"
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Te gusta vender cosas (dulces, ropa, servicios) para ganar dinero extra?",
+    "area": "Negocios"
+  },
+  {
+    "id": 34,
+    "pregunta": "¿Te gustaría aprender a programar para crear tu propio videojuego?",
+    "area": "Tecnología"
+  },
+  {
+    "id": 35,
+    "pregunta": "¿Te gusta leer sobre historia y entender cómo vivía la gente antes?",
+    "area": "Humanidades"
+  },
+  {
+    "id": 36,
+    "pregunta": "¿Eres el que siempre nota los errores de ortografía en los demás?",
+    "area": "Detallista"
+  },
+  {
+    "id": 37,
+    "pregunta": "¿Te gustaría trabajar protegiendo el medio ambiente o especies en peligro?",
+    "area": "Naturaleza"
+  },
+  {
+    "id": 38,
+    "pregunta": "¿Te gusta debatir con otros sobre temas polémicos?",
+    "area": "Comunicación"
+  },
+  {
+    "id": 39,
+    "pregunta": "¿Te interesa saber cómo funcionan las leyes y la justicia?",
+    "area": "Leyes"
+  },
+  {
+    "id": 40,
+    "pregunta": "¿Disfrutas tocando un instrumento o creando música?",
+    "area": "Artístico"
+  },
+  {
+    "id": 41,
+    "pregunta": "¿Te gusta hacer listas de cosas por hacer y tacharlas?",
+    "area": "Organización"
+  },
+  {
+    "id": 42,
+    "pregunta": "¿Te gustaría viajar por el mundo y conocer culturas muy diferentes?",
+    "area": "Social/Antropología"
+  },
+  {
+    "id": 43,
+    "pregunta": "¿Te genera curiosidad saber cómo se fabrican los productos masivos?",
+    "area": "Industrial"
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Te gustaría ser el jefe de tu propio equipo de trabajo algún día?",
+    "area": "Liderazgo"
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Te gusta analizar los datos o estadísticas de tus deportes favoritos?",
+    "area": "Lógica"
+  },
+  {
+    "id": 46,
+    "pregunta": "¿Te gustaría ayudar a resolver conflictos entre tus amigos o familiares?",
+    "area": "Social"
+  },
+  {
+    "id": 47,
+    "pregunta": "¿Te interesa saber cómo la publicidad influye en lo que compramos?",
+    "area": "Psicología/Marketing"
+  },
+  {
+    "id": 48,
+    "pregunta": "¿Te gusta trabajar con herramientas manuales (martillo, taladro, pinceles)?",
+    "area": "Práctico"
+  },
+  {
+    "id": 49,
+    "pregunta": "¿Te gustaría investigar curas para enfermedades nuevas?",
+    "area": "Ciencia"
+  },
+  {
+    "id": 50,
+    "pregunta": "¿Te sientes cómodo siguiendo reglas estrictas en un juego o trabajo?",
+    "area": "Metódico"
+  },
+  {
+    "id": 51,
+    "pregunta": "¿Te gusta tomar fotos y editarlas para que se vean profesionales?",
+    "area": "Visual"
+  },
+  {
+    "id": 52,
+    "pregunta": "¿Te interesa la psicología y por qué las personas se comportan así?",
+    "area": "Social"
+  },
+  {
+    "id": 53,
+    "pregunta": "¿Te gustaría trabajar en una oficina moderna con mucha tecnología?",
+    "area": "Tecnología"
+  },
+  {
+    "id": 54,
+    "pregunta": "¿Te gusta aprender idiomas extranjeros?",
+    "area": "Comunicación"
+  },
+  {
+    "id": 55,
+    "pregunta": "¿Te gustaría diseñar la interfaz de una aplicación para que sea fácil de usar?",
+    "area": "Diseño/UX"
+  },
+  {
+    "id": 56,
+    "pregunta": "¿Eres de los que prefiere leer el libro antes de ver la película?",
+    "area": "Analítico"
+  },
+  {
+    "id": 57,
+    "pregunta": "¿Te gusta el teatro o actuar frente a otros?",
+    "area": "Artístico"
+  },
+  {
+    "id": 58,
+    "pregunta": "¿Te interesaría trabajar con números y cálculos financieros?",
+    "area": "Contable"
+  },
+  {
+    "id": 59,
+    "pregunta": "¿Te gustaría trabajar en una reserva natural lejos de la ciudad?",
+    "area": "Naturaleza"
+  },
+  {
+    "id": 60,
+    "pregunta": "¿Eres bueno encontrando la solución más rápida a un problema cotidiano?",
+    "area": "Práctico"
+  },
+  {
+    "id": 61,
+    "pregunta": "¿Te gusta explicar temas difíciles a tus compañeros de clase?",
+    "area": "Educación"
+  },
+  {
+    "id": 62,
+    "pregunta": "¿Te gustaría manejar maquinaria pesada o drones?",
+    "area": "Técnico"
+  },
+  {
+    "id": 63,
+    "pregunta": "¿Te gusta estar al tanto de los últimos lanzamientos tecnológicos?",
+    "area": "Tecnología"
+  },
+  {
+    "id": 64,
+    "pregunta": "¿Te gustaría asesorar a personas para que mejoren su imagen o marca?",
+    "area": "Consultoría"
+  },
+  {
+    "id": 65,
+    "pregunta": "¿Te gusta coleccionar objetos y mantenerlos bien ordenados?",
+    "area": "Convencional"
+  },
+  {
+    "id": 66,
+    "pregunta": "¿Te interesaría trabajar en el mundo de la radio, podcast o televisión?",
+    "area": "Comunicación"
+  },
+  {
+    "id": 67,
+    "pregunta": "¿Te gusta armar maquetas o estructuras a pequeña escala?",
+    "area": "Arquitectura"
+  },
+  {
+    "id": 68,
+    "pregunta": "¿Te gustaría ser voluntario en una causa social o ambiental?",
+    "area": "Social"
+  },
+  {
+    "id": 69,
+    "pregunta": "¿Te atrae la idea de invertir en la bolsa de valores?",
+    "area": "Finanzas"
+  },
+  {
+    "id": 70,
+    "pregunta": "¿Te gusta analizar los ingredientes de la comida que compras?",
+    "area": "Salud/Ciencia"
+  },
+  {
+    "id": 71,
+    "pregunta": "¿Prefieres los trabajos que tienen resultados visibles de inmediato?",
+    "area": "Práctico"
+  },
+  {
+    "id": 72,
+    "pregunta": "¿Te gusta participar en juegos de mesa que requieren mucha estrategia?",
+    "area": "Estratégico"
+  },
+  {
+    "id": 73,
+    "pregunta": "¿Te gustaría trabajar en un museo o sitio arqueológico?",
+    "area": "Historia"
+  },
+  {
+    "id": 74,
+    "pregunta": "¿Eres bueno detectando si alguien te está mintiendo?",
+    "area": "Intuición/Social"
+  },
+  {
+    "id": 75,
+    "pregunta": "¿Te gustaría diseñar campañas para redes sociales?",
+    "area": "Marketing"
+  },
+  {
+    "id": 76,
+    "pregunta": "¿Te gusta aprender sobre diferentes religiones o filosofías?",
+    "area": "Humanidades"
+  },
+  {
+    "id": 77,
+    "pregunta": "¿Te sientes cómodo trabajando bajo presión o con tiempo límite?",
+    "area": "Resiliencia"
+  },
+  {
+    "id": 78,
+    "pregunta": "¿Te gustaría trabajar en el mar o cerca de océanos?",
+    "area": "Naturaleza"
+  },
+  {
+    "id": 79,
+    "pregunta": "¿Te gusta comparar precios de diferentes tiendas antes de comprar?",
+    "area": "Analítico"
+  },
+  {
+    "id": 80,
+    "pregunta": "¿Te gustaría crear tu propia marca de ropa o accesorios?",
+    "area": "Emprendimiento"
+  },
+  {
+    "id": 81,
+    "pregunta": "¿Te divierte aprender trucos de magia o cosas que requieren agilidad mental?",
+    "area": "Habilidad"
+  },
+  {
+    "id": 82,
+    "pregunta": "¿Te gustaría trabajar en un hospital ayudando en cirugías o emergencias?",
+    "area": "Salud"
+  },
+  {
+    "id": 83,
+    "pregunta": "¿Te gusta escribir reseñas sobre juegos, libros o comida?",
+    "area": "Comunicación"
+  },
+  {
+    "id": 84,
+    "pregunta": "¿Te gustaría aprender cómo se genera la energía limpia?",
+    "area": "Ingeniería"
+  },
+  {
+    "id": 85,
+    "pregunta": "¿Te gusta organizar eventos como fiestas de cumpleaños o torneos?",
+    "area": "Gestión"
+  },
+  {
+    "id": 86,
+    "pregunta": "¿Te sientes bien cuando logras que dos personas se pongan de acuerdo?",
+    "area": "Mediación"
+  },
+  {
+    "id": 87,
+    "pregunta": "¿Te gustaría trabajar en el espacio o en temas de astronomía?",
+    "area": "Ciencia"
+  },
+  {
+    "id": 88,
+    "pregunta": "¿Te gusta dibujar planos o mapas?",
+    "area": "Diseño Técnico"
+  },
+  {
+    "id": 89,
+    "pregunta": "¿Te gustaría investigar cómo mejorar la calidad del aire o del agua?",
+    "area": "Ambiente"
+  },
+  {
+    "id": 90,
+    "pregunta": "¿Prefieres las tareas manuales a las tareas de oficina?",
+    "area": "Realista"
+  },
+  {
+    "id": 91,
+    "pregunta": "¿Te gusta estar enterado de los descubrimientos científicos del mes?",
+    "area": "Investigación"
+  },
+  {
+    "id": 92,
+    "pregunta": "¿Te gustaría ser quien entreviste a personas famosas o interesantes?",
+    "area": "Periodismo"
+  },
+  {
+    "id": 93,
+    "pregunta": "¿Te gusta usar hojas de cálculo para organizar información?",
+    "area": "Administrativo"
+  },
+  {
+    "id": 94,
+    "pregunta": "¿Te gustaría trabajar en una cocina profesional de un hotel?",
+    "area": "Servicios"
+  },
+  {
+    "id": 95,
+    "pregunta": "¿Te gusta analizar los anuncios de YouTube para ver si son efectivos?",
+    "area": "Publicidad"
+  },
+  {
+    "id": 96,
+    "pregunta": "¿Te gustaría trabajar con robots o inteligencia artificial?",
+    "area": "Tecnología"
+  },
+  {
+    "id": 97,
+    "pregunta": "¿Te interesa el derecho y cómo defender a personas en problemas?",
+    "area": "Leyes"
+  },
+  {
+    "id": 98,
+    "pregunta": "¿Te gusta decorar platos de comida para que se vean bien?",
+    "area": "Estética"
+  },
+  {
+    "id": 99,
+    "pregunta": "¿Te gustaría trabajar en un aeropuerto o con aviones?",
+    "area": "Técnico"
+  },
+  {
+    "id": 100,
+    "pregunta": "¿Te sientes satisfecho cuando terminas un proyecto largo y complejo?",
+    "area": "Logro"
+  }
+]
